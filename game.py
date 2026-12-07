@@ -25,7 +25,7 @@ questions = [
         "answer": "A",
     },
     {
-        "question": "Which skill increases when you mine ores?",
+        "question": "W4321`hich skill increases when you mine ores?",
         "options": ["Fishing", "Combat", "Mining", "Alchemy"],
         "answer": "C",
     },
